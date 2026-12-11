@@ -1,0 +1,25 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.history
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Next.js
+node_modules/
+.next/
+.env.local
+tsconfig.tsbuildinfo
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
